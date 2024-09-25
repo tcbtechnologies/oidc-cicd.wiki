@@ -1,0 +1,1 @@
+CFSSL Originally supported PKCS11 tokens. This was removed in https://github.com/cloudflare/cfssl/issues/519 ; There's a new bug for it in https://github.com/cloudflare/cfssl/issues/563 but there has been negative movement on it since. https://github.com/jimmypw/cfssl/tree/1.3.2-pkcs11 is an implementation of a PKCS11 signer.
